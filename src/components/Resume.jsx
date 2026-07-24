@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
 import ScrambleText from './ScrambleText';
+import ScrollReveal from './ScrollReveal';
 
 const education = [
   {
@@ -21,19 +22,13 @@ export default function Resume() {
     <section id="resume-section" className="py-28 transition-colors duration-300">
       <div className="max-w-6xl mx-auto px-6">
         {/* Section Header */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-100px' }}
-          transition={{ duration: 0.6 }}
-          className="mb-16"
-        >
+        <ScrollReveal variant="fadeLeft">
           <span className="text-primary font-mono text-sm">// Resume</span>
           <h2 className="text-4xl md:text-5xl font-bold text-white mt-2">
             &lt;<ScrambleText text="Education" className="hover:text-primary transition-colors cursor-default" /> /&gt;
           </h2>
           <div className="w-20 h-1 bg-primary mt-4 rounded-full" />
-        </motion.div>
+        </ScrollReveal>
 
         {/* Git Timeline */}
         <div className="relative pl-8 border-l-2 border-primary/30 space-y-12 mb-16">

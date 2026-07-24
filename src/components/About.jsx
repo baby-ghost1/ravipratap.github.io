@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
 import ScrambleText from './ScrambleText';
+import ScrollReveal from './ScrollReveal';
 
 const skills = [
   { name: 'C++', icon: 'devicon-cplusplus-plain', color: '#659ad2' },
@@ -25,19 +26,13 @@ export default function About() {
     <section id="about-section" className="py-28 transition-colors duration-300">
       <div className="max-w-6xl mx-auto px-6">
         {/* Section Header */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-100px' }}
-          transition={{ duration: 0.6 }}
-          className="mb-16"
-        >
+        <ScrollReveal variant="fadeUp">
           <span className="text-primary font-mono text-sm">// About Me</span>
           <h2 className="text-4xl md:text-5xl font-bold text-white mt-2">
             &lt;<ScrambleText text="WhoAmI" className="hover:text-primary transition-colors cursor-default" /> /&gt;
           </h2>
           <div className="w-20 h-1 bg-primary mt-4 rounded-full" />
-        </motion.div>
+        </ScrollReveal>
 
         {/* About Card - Code Editor Style */}
         <motion.div

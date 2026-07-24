@@ -1,5 +1,8 @@
 import { motion } from 'framer-motion';
 import ScrambleText from './ScrambleText';
+import LazyImage from './LazyImage';
+import ScrollReveal from './ScrollReveal';
+import TiltCard from './TiltCard';
 
 const projects = [
   {
@@ -42,22 +45,16 @@ export default function Projects() {
     <section id="project-section" className="py-28 transition-colors duration-300">
       <div className="max-w-6xl mx-auto px-6">
         {/* Section Header */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-100px' }}
-          transition={{ duration: 0.6 }}
-          className="mb-16"
-        >
+        <ScrollReveal variant="fadeUp">
           <span className="text-primary font-mono text-sm">// Projects</span>
           <h2 className="text-4xl md:text-5xl font-bold text-white mt-2">
             &lt;<ScrambleText text="MyWork" className="hover:text-primary transition-colors cursor-default" /> /&gt;
           </h2>
           <div className="w-20 h-1 bg-primary mt-4 rounded-full" />
-        </motion.div>
+        </ScrollReveal>
 
         {/* Project Cards */}
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-3 gap-8 items-stretch">
           {projects.map((project, index) => (
             <motion.div
               key={project.title}
@@ -65,9 +62,10 @@ export default function Projects() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-50px' }}
               transition={{ duration: 0.5, delay: index * 0.15 }}
-              className="group"
+              className="group h-full"
             >
-              <div className="bg-[#1a1b26] rounded-xl border border-white/10 overflow-hidden hover:border-primary/30 transition-all duration-300 hover:shadow-lg hover:shadow-primary/5 h-full flex flex-col">
+              <TiltCard className="h-full">
+                <div className="bg-[#1a1b26] rounded-xl border border-white/10 overflow-hidden hover:border-primary/30 transition-all duration-300 hover:shadow-lg hover:shadow-primary/5 h-full flex flex-col">
                 {/* Editor tab */}
                 <div className="flex items-center gap-2 px-4 py-3 bg-[#16161e] border-b border-white/5">
                   <div className="flex gap-1.5">
@@ -83,9 +81,12 @@ export default function Projects() {
                   href={project.liveUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="block h-48 bg-cover bg-center bg-no-repeat relative overflow-hidden"
-                  style={{ backgroundImage: `url(${project.image})` }}
+                  className="block h-48 relative overflow-hidden"
                 >
+                  <LazyImage
+                    src={project.image}
+                    className="absolute inset-0"
+                  />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#1a1b26] via-transparent to-transparent" />
                   <div className="absolute inset-0 bg-primary/0 group-hover:bg-primary/10 transition-all duration-500 flex items-center justify-center">
                     <span className="text-white opacity-0 group-hover:opacity-100 transition-all duration-300 text-xs font-mono bg-black/60 px-4 py-2 rounded-lg backdrop-blur-sm border border-white/10">
@@ -134,7 +135,8 @@ export default function Projects() {
                     </a>
                   </div>
                 </div>
-              </div>
+                </div>
+              </TiltCard>
             </motion.div>
           ))}
         </div>

@@ -25,7 +25,8 @@ const contactInfo = [
     icon: 'fa-solid fa-file-lines',
     label: 'resume',
     value: 'Download CV',
-    href: 'https://drive.google.com/file/d/1dL-l4PK_seuaTqJbPf3mQDaVDfNOY2bF/view?usp=sharing',
+    href: '/Ravi_Pratap___Resume.pdf',
+    download: 'Ravi_Pratap_Resume',
   },
 ];
 
@@ -87,6 +88,7 @@ export default function Contact() {
                 {info.href ? (
                   <a
                     href={info.href}
+                    download={info.download}
                     target={info.href.startsWith('http') ? '_blank' : undefined}
                     rel={info.href.startsWith('http') ? 'noopener noreferrer' : undefined}
                     className="text-primary hover:underline"

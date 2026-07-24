@@ -22,7 +22,7 @@ export default function Hero() {
   const displayText = useTypingAnimation(typingTexts, 100);
 
   return (
-    <section id="home-section" className="relative min-h-screen flex items-center overflow-hidden">
+    <section id="home-section" className="relative min-h-screen flex items-center overflow-hidden pt-20 md:pt-0">
       {/* Grid background */}
       <div className="absolute inset-0 opacity-[0.03]"
         style={{

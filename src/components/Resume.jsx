@@ -85,7 +85,8 @@ export default function Resume() {
           transition={{ duration: 0.5 }}
         >
           <a
-            href="https://drive.google.com/file/d/1dL-l4PK_seuaTqJbPf3mQDaVDfNOY2bF/view?usp=sharing"
+            href="/Ravi_Pratap___Resume.pdf"
+            download="Ravi_Pratap_Resume"
             target="_blank"
             rel="noopener noreferrer"
             className="group inline-flex items-center gap-3 bg-[#1a1b26] border border-primary/30 text-primary px-8 py-4 rounded-xl font-mono text-sm hover:bg-primary/10 hover:border-primary transition-all duration-300"

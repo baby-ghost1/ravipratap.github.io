@@ -17,9 +17,11 @@ export default function ProgressBar() {
   }, []);
 
   return (
-    <div
-      className="fixed top-0 left-0 h-1 bg-[#3f37c9] z-[9999] transition-none"
-      style={{ width: `${progress}%` }}
-    />
+    <div className="fixed top-0 left-0 right-0 h-0.5 z-[9999]">
+      <div
+        className="h-full bg-gradient-to-r from-primary/50 via-primary to-primary/50 transition-none"
+        style={{ width: `${progress}%` }}
+      />
+    </div>
   );
 }

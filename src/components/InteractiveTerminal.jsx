@@ -50,8 +50,11 @@ const COMMANDS = {
     return ['Opening GitHub...'];
   },
   resume: () => {
-    window.open('https://drive.google.com/file/d/1dL-l4PK_seuaTqJbPf3mQDaVDfNOY2bF/view?usp=sharing', '_blank');
-    return ['Opening resume...'];
+    const link = document.createElement('a');
+    link.href = '/Ravi_Pratap___Resume.pdf';
+    link.download = 'Ravi_Pratap_Resume';
+    link.click();
+    return ['Downloading resume...'];
   },
   whoami: () => ['ravi@iitpatna — Full Stack Developer'],
   date: () => [new Date().toString()],

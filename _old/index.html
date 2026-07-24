@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>RAVI PRATAP</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Ravi Pratap | Full Stack Developer skilled in React, Node.js, MongoDB and modern web technologies.">
+    <meta name="keywords" content="Ravi Pratap, Full Stack Developer, React Developer, IIT Patna">
+    <meta name="author" content="Ravi Pratap">
+
+    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
+    <link rel="stylesheet" href="css/animate.css">
+    
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+
+    <link rel="stylesheet" href="css/aos.css">
+
+    <link rel="stylesheet" href="css/ionicons.min.css">
+    
+    <link rel="stylesheet" href="css/flaticon.css">
+    <link rel="stylesheet" href="css/icomoon.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+
+<style>
+.about-mf .box-shadow-full {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.about-mf .about-img {
+  margin-bottom: 2rem;
+}
+
+.about-mf .about-img img {
+  margin-left: 10px;
+}
+
+
+.skill-mf .progress {
+  /* background-color: #cde1f8; */
+  margin: .5rem 0 1.2rem 0;
+  border-radius: 0;
+  height: .7rem;
+}
+
+.skill-mf .progress .progress-bar {
+  height: .7rem;
+  background-color: #312e91;
+}
+
+
+.skill-mf h6 {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.skill-mf ul li {
+  position: relative;
+  padding-left: 16px;
+  margin-bottom: 6px;
+}
+
+.skill-mf ul li::before {
+  content: "▹";
+  position: absolute;
+  left: 0;
+  color: #696976;
+}
+
+/* Animation styles */
+#typing-animation {
+  position: relative;
+  font-size: 30px;
+  font-weight: bold;
+  color: rgb(100, 180, 255);
+  overflow: hidden;
+  white-space: nowrap;
+  animation: typing 3s steps(20, end) infinite;
+}
+
+#typing-animation:before {
+  content: "";
+  /* position: absolute; */
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 100%;
+  background-color: #ccc;
+  animation: typing-cursor 0.5s ease-in-out infinite;
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes typing-cursor {
+  from {
+    width: 5px;
+  }
+  to {
+    width: 0;
+  }
+}
+
+
+/* project image zoom effect */
+.zoom-effect {
+  overflow: hidden;
+  transition: transform 0.3s ease-out;
+}
+.zoom-effect:hover {
+  transform: scale(1.1);
+}
+
+
+#progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 4px;
+  width: 0%;
+  background: #3f37c9;
+  z-index: 9999;
+}
+
+
+/* -------- DARK MODE -------- */
+body.dark-mode {
+  background-color: #0f1220;
+  color: #e4e6eb;
+}
+
+body.dark-mode .ftco-section,
+body.dark-mode .navbar,
+body.dark-mode footer {
+  background-color: #0f1220 !important;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode h5,
+body.dark-mode h6 {
+  color: #ffffff;
+}
+
+body.dark-mode p,
+body.dark-mode li,
+body.dark-mode span {
+  color: #cfd2ff;
+}
+
+body.dark-mode .box-shadow-full {
+  background-color: #161a2e;
+}
+
+body.dark-mode .btn-outline-light {
+  border-color: #cfd2ff;
+  color: #cfd2ff;
+}
+
+body.dark-mode .btn-outline-light:hover {
+  background: #cfd2ff;
+  color: #0f1220;
+}
+
+.tech-stack {
+  font-size: 0.9rem;
+  color: #6c757d;
+}
+
+.btn-outline-github i {
+  transition: transform 0.2s ease;
+}
+
+.btn-outline-github:hover i {
+  transform: scale(1.15);
+}
+
+
+/* Social hover container */
+.social-hover li a {
+  transition: transform 0.3s cubic-bezier(.4,0,.2,1);
+}
+
+
+/* STEP 1: Icon moves UP only */
+
+.social-hover li {
+  margin: 0 14px;   
+}
+
+.social-hover li a:hover {
+  transform: translateY(-8px);
+}
+
+/* Label hidden by default */
+.social-hover li a::after {
+  content: attr(data-label);
+  position: absolute;
+  bottom: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.9rem;   
+  color: #cfd2ff;
+  opacity: 0;
+  white-space: nowrap;
+  pointer-events: none;
+
+  transition: opacity 0.25s ease;
+  transition-delay: 0s; /* no delay initially */
+}
+
+/* STEP 2: Name appears AFTER icon moves */
+.social-hover li a:hover::after {
+  opacity: 1;
+  transition-delay: 0.10s; 
+}
+
+
+/* Made with text */
+.made-with {
+  font-weight: 600;
+  margin-right: 4.5px;
+}
+
+/* Heart base */
+.heart-icon {
+  display: inline-block;
+  font-size: 1.3rem;              /* 👈 HEART BADA */
+  color: #e63946;
+  cursor: pointer;
+  animation: heartbeat 1.6s ease-in-out infinite,
+             glowPulse 3.5s ease-in-out infinite; /* 👈 random glow */
+  filter: drop-shadow(0 0 6px rgba(230, 57, 70, 0.6));
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+
+/* Hover = fast beat + stronger glow */
+.heart-icon:hover {
+  animation-duration: 0.6s, 1.5s;   /* heartbeat fast, glow bhi tez */
+  filter: drop-shadow(0 0 14px rgba(230, 57, 70, 0.95));
+}
+
+
+/* Heartbeat animation */
+@keyframes heartbeat {
+  0%   { transform: scale(1); }
+  25%  { transform: scale(1.2); }
+  40%  { transform: scale(1); }
+  60%  { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+
+@keyframes glowPulse {
+  0% {
+    filter: drop-shadow(0 0 5px rgba(230, 57, 70, 0.4));
+  }
+  50% {
+    filter: drop-shadow(0 0 10px rgba(230, 57, 70, 0.8));
+  }
+  100% {
+    filter: drop-shadow(0 0 5px rgba(230, 57, 70, 0.4));
+  }
+}
+
+body.dark-mode .heart-icon {
+  filter: drop-shadow(0 0 10px rgba(248, 113, 113, 0.9));
+}
+
+
+/* Heart particle */
+.heart-particle {
+  position: fixed;
+  width: 6px;
+  height: 6px;
+  background-color: #e63946;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  animation: particle-fly 0.8s ease-out forwards;
+  filter: drop-shadow(0 0 6px rgba(230, 57, 70, 0.9));
+}
+
+/* Particle animation */
+@keyframes particle-fly {
+  0% {
+    transform: translate(0, 0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(var(--x), var(--y)) scale(0);
+    opacity: 0;
+  }
+}
+
+
+/* Heart jump on click */
+.heart-icon.jump {
+  animation: heartJump 0.35s ease-out;
+}
+
+/* Jump animation */
+@keyframes heartJump {
+  0% {
+    transform: translateY(0) scale(1);
+  }
+  40% {
+    transform: translateY(-10px) scale(1.15);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+  }
+}
+
+
+</style>
+</head>
+
+<body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
+	  
+  <div id="progress-bar"></div>
+	  
+    <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
+	    <div class="container">
+	      <a class="navbar-brand" href="index.html">Ravi.</a>
+	      <button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+	        <span class="oi oi-menu"></span> Menu
+	      </button>
+
+	      <div class="collapse navbar-collapse" id="ftco-nav">
+	        <ul class="navbar-nav nav ml-auto">
+	          <li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
+	          <li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
+	          <li class="nav-item"><a href="#resume-section" class="nav-link"><span>Resume</span></a></li>
+	          <li class="nav-item"><a href="#project-section" class="nav-link"><span>Projects</span></a></li>
+	          <li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
+	        </ul>
+
+          <button id="theme-toggle" class="btn btn-sm btn-outline-light ml-3">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+
+	      </div>
+	    </div>
+	  </nav>
+
+	  <section id="home-section" class="hero">
+		  <div class="home-slider  owl-carousel">
+	       <div class="slider-item ">
+	      	<div class="overlay"></div>
+	         <div class="container">
+	          <div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end" data-scrollax-parent="true">
+	          	<div class="one-third js-fullheight order-md-last img" style="background-image:url(images/bg_1.png);">
+	          	 <div class="overlay"></div>
+	          	</div>
+		          <div class="one-forth d-flex  align-items-center ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
+		          	<div class="text">
+		          		<span class="subheading">Hello!</span>
+			            <h1 class="mb-4 mt-3">I'm <span>Ravi</span></h1>
+
+						<!-- Element to contain animated typing -->
+						<span id="typing-animation"></span>
+
+						<script>
+
+						const typingAnimationElement = document.getElementById('typing-animation');
+
+						// Create an array of typing text
+						const typingTexts = [
+						'Full Stack Developer  ',
+						'Competitive Programmer  ',
+						];
+
+						// Create a function to display the typing animation for a given text
+						function playTypingAnimation(text) {
+						// Loop through each character and add it to the element
+						for (let i = 0; i < text.length; i++) {
+							setTimeout(() => {
+							typingAnimationElement.textContent += text[i];
+							}, i * 200); // Increase the delay to slow down the typing animation
+						}
+
+						// Once the animation is complete, reset the text and start over
+						setTimeout(() => {
+							typingAnimationElement.textContent = '';
+							playTypingAnimation(typingTexts[(typingTexts.indexOf(text) + 1) % typingTexts.length]);
+						}, text.length * 200);
+						}
+
+						// Start the typing animation loop
+						playTypingAnimation(typingTexts[0]);
+
+						</script>
+
+            <br>
+						<br>
+
+			      <h2>Full Stack Developer</h2>
+						
+							<a href="https://github.com/baby-ghost1" class="btn btn-white btn-outline-white btn-outline-github py-3 px-4">
+                <i class="fa-brands fa-github fa-xl mr-3"></i> My Works
+              </a>
+		            </div>
+		          </div>
+	        	</div>
+	        </div>
+	      </div>
+		</div>
+    </section>
+
+
+
+<section id="about-section" class="ftco-about ftco-section ftco-no-pb about-mf">
+  <div class="container">
+    <!-- Heading similar to Resume section -->
+    <div class="row justify-content-center pb-5">
+      <div class="col-md-10 heading-section text-center ftco-animate">
+        <h1 class="big big-2">About</h1> 
+        <h2 class="mb-4"> <i class="fa-solid fa-user mr-2"></i> About Me
+</h2> 
+        <p>
+          I am passionate about web development and love experimenting with clean, smooth, and modern user interfaces. I enjoy turning creative ideas into interactive designs and continuously learning new tools and technologies to improve my skills.
+        </p>
+      </div>
+    </div>
+
+    <!-- Skills section -->
+    <div class="row justify-content-center">
+      <div class="col-md-12 col-lg-12 d-flex">
+        <div class="box-shadow-full w-100">
+          <div class="row">
+            <div class="col-md-12 col-lg-12">
+              <div class="skill-mf">
+                <p class="title-s text-center" style="font-size: 28px; font-weight: 800;"><i class="fa-solid fa-screwdriver-wrench mr-2"></i>
+ Skills</p>
+
+<div class="row">
+
+  <!-- Programming Languages -->
+  <div class="col-sm-6 col-md-4">
+    <h6 class="mb-2">
+      <i class="fa-solid fa-code me-2"></i> Programming Languages
+    </h6>
+    <ul class="list-unstyled">
+      <li>C / C++</li>
+      <li>Python</li>
+      <li>JavaScript</li>
+      <li>MATLAB</li>
+    </ul>
+  </div>
+
+  <!-- Frontend -->
+  <div class="col-sm-6 col-md-4">
+    <h6 class="mb-2">
+      <i class="fa-solid fa-laptop-code me-2"></i> Frontend Technologies
+    </h6>
+    <ul class="list-unstyled">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>React.js</li>
+      <li>Tailwind CSS</li>
+    </ul>
+  </div>
+
+  <!-- Backend -->
+  <div class="col-sm-6 col-md-4">
+    <h6 class="mb-2">
+      <i class="fa-solid fa-server me-2"></i> Backend Technologies
+    </h6>
+    <ul class="list-unstyled">
+      <li>Node.js</li>
+      <li>Express.js</li>
+      <li>REST APIs</li>
+    </ul>
+  </div>
+
+  <!-- Databases -->
+  <div class="col-sm-6 col-md-4 mt-3">
+    <h6 class="mb-2">
+      <i class="fa-solid fa-database me-2"></i> Databases
+    </h6>
+    <ul class="list-unstyled">
+      <li>MySQL</li>
+      <li>MongoDB</li>
+    </ul>
+  </div>
+
+  <!-- DevOps -->
+  <div class="col-sm-6 col-md-4 mt-3">
+    <h6 class="mb-2">
+      <i class="fa-solid fa-cloud-arrow-up me-2"></i> DevOps & Deployment
+    </h6>
+    <ul class="list-unstyled">
+      <li>Vercel</li>
+      <li>Render</li>
+      <li>Environment Variables</li>
+      <li>CORS</li>
+    </ul>
+  </div>
+
+  <!-- Tools -->
+  <div class="col-sm-6 col-md-4 mt-3">
+    <h6 class="mb-2">
+      <i class="fa-solid fa-screwdriver-wrench me-2"></i> Tools & Data
+    </h6>
+    <ul class="list-unstyled">
+      <li>Git</li>
+      <li>GitHub</li>
+      <li>Excel</li>
+      <li>Power BI</li>
+    </ul>
+  </div>
+
+</div>
+
+
+            </div> 
+          </div> 
+        </div> 
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+	
+    <section class="ftco-section ftco-no-pb" id="resume-section">
+    	<div class="container">
+    		<div class="row justify-content-center pb-5">
+          <div class="col-md-10 heading-section text-center ftco-animate">
+          	<h1 class="big big-2">Resume</h1>
+            <h2 class="mb-4"><i class="fa-solid fa-file-lines mr-2"></i>
+ Resume</h2>
+            <p>
+               I'm an enthusiastic web developer currently pursuing my undergraduate studies, with a strong interest in crafting clean, responsive, and engaging web experiences. I love diving into new projects, experimenting with fresh ideas, and continuously expanding my skill set across front-end and back-end technologies. Whether it's building sleek interfaces or solving complex problems, I'm always excited to learn, collaborate, and create.
+            </p>
+          </div>
+        </div>
+
+		<br>
+		<br>
+
+		<div class="row">
+			<h1 class="big-4"><i class="fa-solid fa-graduation-cap mr-2"></i>Education</h1>
+			<div class="underline"></div>
+		</div>
+		<br>
+		
+			<div class="row">
+    			<div class="col-md-6">
+    				<div class="resume-wrap ftco-animate">
+    					<span class="date">2022-2026</span>
+    					<h2>Bachelor's in Maths and Computing</h2>
+    					<span class="position">Indian Institute of Technology(IIT), Patna</span>
+    				</div>
+    			</div>
+
+    			<div class="col-md-6">
+    				<div class="resume-wrap ftco-animate">
+    					<span class="date">2019-2021</span>
+    					<h2>Higher Secondary School</h2>
+    					<span class="position">Jawahar Navodaya Vidyalaya, Fatehpur(UP)</span>
+    				</div>
+				</div>
+    		</div>
+
+    		<div class="row justify-content-center mt-5">
+    			<div class="col-md-6 text-center ftco-animate">
+    				<p><a href="#" class="btn btn-primary py-4 px-5">Download CV</a></p>
+    			</div>
+    		</div>
+    	</div>
+    </section>
+
+   
+
+    <section class="ftco-section" id="project-section">
+      <div class="container">
+        <div class="row justify-content-center mb-5 pb-5">
+          <div class="col-md-7 heading-section text-center ftco-animate">
+            <h1 class="big big-2">Projects</h1>
+            <h2 class="mb-4"><i class="fa-solid fa-folder-open mr-2"></i>
+Projects</h2>
+          </div>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-md-4 d-flex ftco-animate">
+           <div class="blog-entry justify-content-end">
+    <a href="https://cliply-facebook-video-downloader.vercel.app/"
+       class="block-20 zoom-effect"
+       style="background-image: url('images/cliply.svg');">
+    </a>
+
+    <div class="text mt-3 float-right d-block">
+      <h3 class="heading">
+        <a href="https://cliply-facebook-video-downloader.vercel.app/">
+          Cliply - Facebook Video Downloader
+        </a>
+      </h3>
+
+      <p>
+        Full-stack web app to download Facebook videos & reels in multiple resolutions
+        with merged audio support.
+      </p>
+
+      <p class="tech-stack">
+        <strong>Tech:</strong> React.js, Tailwind CSS, Node.js, Express.js, yt-dlp, REST API
+      </p>
+
+      <p class="mb-2">
+        <small><strong>Deployment:</strong> Vercel (Frontend), Render (Backend)</small><br>
+        <small><strong>Date:</strong> Jan 2026</small>
+      </p>
+
+      <a href="https://cliply-facebook-video-downloader.vercel.app/"
+         class="btn btn-sm btn-outline-primary mt-2">
+         Live Demo
+      </a>
+
+      <a href="https://github.com/baby-ghost1/Facebook-Video-Downloader.git"
+         class="btn btn-sm btn-outline-success mt-2 ml-2">
+         GitHub
+      </a>
+    </div>
+  </div>
+</div>
+
+          <div class="col-md-4 d-flex ftco-animate">
+  <div class="blog-entry justify-content-end">
+    <a href="#"
+       class="block-20 zoom-effect"
+       style="background-image: url('images/proj_1.jpg');">
+    </a>
+
+    <div class="text mt-3 float-right d-block">
+      <h3 class="heading">
+        <a href="#">Weather Application</a>
+      </h3>
+
+      <p>
+        Global weather application providing real-time weather information
+        for locations worldwide.
+      </p>
+
+      <p class="tech-stack">
+        <strong>Tech:</strong> HTML, CSS, JavaScript, Weather API
+      </p>
+
+      <a href="#"
+         class="btn btn-sm btn-outline-primary mt-2">
+         Live Demo
+      </a>
+
+      <a href="https://github.com/baby-ghost1/weather-app"
+         class="btn btn-sm btn-outline-success mt-2 ml-2">
+         GitHub
+      </a>
+    </div>
+  </div>
+</div>
+
+          <div class="col-md-4 d-flex ftco-animate">
+  <div class="blog-entry justify-content-end">
+    <a href="#"
+       class="block-20 zoom-effect"
+       style="background-image: url('images/proj_2.png');">
+    </a>
+
+    <div class="text mt-3 float-right d-block">
+      <h3 class="heading">
+        <a href="#">QR Code Generator</a>
+      </h3>
+
+      <p>
+        Web-based QR Code generator that converts text or URLs into
+        scannable QR codes instantly.
+      </p>
+
+      <p class="tech-stack">
+        <strong>Tech:</strong> HTML, CSS, JavaScript
+      </p>
+
+      <a href="#"
+         class="btn btn-sm btn-outline-primary mt-2">
+         Live Demo
+      </a>
+
+      <a href="https://github.com/baby-ghost1/qr-code-generator"
+         class="btn btn-sm btn-outline-success mt-2 ml-2">
+         GitHub
+      </a>
+    </div>
+  </div>
+</div>
+
+        </div>
+	  </div>
+    </section>
+
+	<section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
+				<div class="row justify-content-center">
+					<div class="col-md-7 ftco-animate text-center">
+						<h2>More projects on<span> Github  </span> </h2>
+						<div class="heading"> <h4> I love to create Web Development Projects </h4>
+						<br>
+						<p><a href="https://github.com/baby-ghost1" class="btn btn-white py-3 px-5">GitHub</a></p>
+						</div>
+					</div>
+				</div>
+	</section>
+
+
+
+    <section class="ftco-section contact-section ftco-no-pb" id="contact-section">
+      <div class="container">
+      	<div class="row justify-content-center mb-5 pb-3">
+          <div class="col-md-7 heading-section text-center ftco-animate">
+            <h1 class="big big-2">Contact</h1>
+            <h2 class="mb-4"><i class="fa-solid fa-envelope-open-text mr-2"></i>
+Contact Me</h2>
+          </div>
+        </div>
+
+        <div class="row d-flex contact-info mb-5">
+          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          	<div class="align-self-stretch box p-4 text-center">
+          		<div class="icon d-flex align-items-center justify-content-center">
+          			<span class="icon-map-signs"></span>
+          		</div>
+          		<h3 class="mb-4">Address</h3>
+	            <p>Patna, India</p>
+	          </div>
+          </div>
+          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          	<div class="align-self-stretch box p-4 text-center">
+          		<div class="icon d-flex align-items-center justify-content-center">
+          			<span class="icon-phone2"></span>
+          		</div>
+          		<h3 class="mb-4">Contact Number</h3>
+	            <p><a href="tel://9569502048">+91-9569502048</a></p>
+	          </div>
+          </div>
+          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          	<div class="align-self-stretch box p-4 text-center">
+          		<div class="icon d-flex align-items-center justify-content-center">
+          			<span class="icon-paper-plane"></span>
+          		</div>
+          		<h3 class="mb-4">Email Address</h3>
+	            <p><a href="mailto:ravipratap.gusknp2022@gmail.com">ravipratap.gusknp2022@gmail.com</a></p>
+	          </div>
+          </div>
+          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          	<div class="align-self-stretch box p-4 text-center">
+          		<div class="icon d-flex align-items-center justify-content-center">
+          			<span class="icon-globe"></span>
+          		</div>
+          		<h3 class="mb-4">Download Resume</h3>
+	            <p><a href="https://drive.google.com/file/d/1dL-l4PK_seuaTqJbPf3mQDaVDfNOY2bF/view?usp=sharing">Resume Link</a></p>
+	          </div>
+          </div>
+
+		  <div class="container">
+			<br>
+			<br>
+
+
+
+<div class="row justify-content-center">
+  <div class="col-md-7 ftco-animate text-center">
+    <h2>
+     <!-- <i class="fa-solid fa-circle-question mr-2"></i> -->
+      <!-- <i class="fa-solid fa-lightbulb mr-2"></i> -->
+<i class="fa-solid fa-message mr-2"></i>
+
+ Have a<span> Question? </span>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSeSPJwE4ZD4lTg1uuWT8s12QVA5zwRymHmpLyEcIcrDtQJ3lw/viewform" 
+         target="_blank" class="arrow-link" style="text-decoration: none; font-size: 2rem;">
+         &#8594;
+      </a>
+    </h2>
+  </div>
+</div>
+
+    <br>
+					<ul class="ftco-footer-social list-unstyled d-flex justify-content-center align-items-center mb-0 social-hover">
+
+  <li class="ftco-animate normal-txt">Let's Connect</li>
+
+  <li class="ftco-animate">
+    <a href="https://www.linkedin.com/in/iravipratap" data-label="LinkedIn">
+      <span class="icon-linkedin"></span>
+    </a>
+  </li>
+
+  <li class="ftco-animate">
+    <a href="https://twitter.com/i_ravi_pratap" data-label="Twitter">
+      <span class="icon-twitter"></span>
+    </a>
+  </li>
+
+  <li class="ftco-animate">
+    <a href="https://facebook.com/ravipratap" data-label="Facebook">
+      <span class="icon-facebook"></span>
+    </a>
+  </li>
+
+  <li class="ftco-animate">
+    <a href="https://www.instagram.com/i.ravi.pratap" data-label="Instagram">
+      <span class="icon-instagram"></span>
+    </a>
+  </li>
+
+</ul>
+
+				<br>
+		   </div>
+   </div>
+ </section>
+
+
+ 
+	
+    <footer class="ftco-footer ftco-section">
+		<div class="container">
+		  <div class="row">
+			<div class="col-md-12 text-center">
+  
+	<p>
+	Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | <span class="made-with">Made with</span>
+<i class="icon-heart heart-icon" aria-hidden="true"></i>
+	</p>
+			</div>
+		  </div>
+		</div>
+	  </footer>
+
+
+  <!-- loader -->
+  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
+
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/jquery-migrate-3.0.1.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/jquery.easing.1.3.js"></script>
+  <script src="js/jquery.waypoints.min.js"></script>
+  <script src="js/jquery.stellar.min.js"></script>
+  <script src="js/owl.carousel.min.js"></script>
+  <script src="js/jquery.magnific-popup.min.js"></script>
+  <script src="js/aos.js"></script>
+  <script src="js/jquery.animateNumber.min.js"></script>
+  <script src="js/scrollax.min.js"></script>
+  
+  <script src="js/main.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="js/heart.js"></script>
+
+  </body>
+</html>

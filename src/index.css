@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #374151;
+  color: rgba(255, 255, 255, 0.8);
+  overflow-x: hidden;
+}
+
+body.dark-mode {
+  background-color: #000000;
+  color: #e4e6eb;
+}
+
+/* Selection color */
+::selection {
+  background: rgba(255, 189, 57, 0.3);
+  color: #fff;
+}
+
+/* Heart particle */
+.heart-particle {
+  position: fixed;
+  width: 6px;
+  height: 6px;
+  background-color: #e63946;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  animation: particle-fly 0.8s ease-out forwards;
+  filter: drop-shadow(0 0 6px rgba(230, 57, 70, 0.9));
+}
+
+@keyframes particle-fly {
+  0% { transform: translate(0, 0) scale(1); opacity: 1; }
+  100% { transform: translate(var(--x), var(--y)) scale(0); opacity: 0; }
+}
+
+/* Progress bar */
+#progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0%;
+  background: linear-gradient(90deg, #ffbd39, #e63946);
+  z-index: 9999;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #1a1b26; }
+::-webkit-scrollbar-thumb { background: #ffbd39; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #e6a830; }
+
+/* Section */
+section { scroll-margin-top: 80px; }
+
+/* Skills marquee */
+@keyframes scroll-left {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-33.333%); }
+}
+
+/* Glow effect for primary elements */
+.glow-primary {
+  box-shadow: 0 0 20px rgba(255, 189, 57, 0.15);
+}
+
+/* Code rain for loader */
+@keyframes codeRain {
+  0% { transform: translateY(-100%); opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { transform: translateY(100vh); opacity: 0; }
+}
+
+/* Floating code snippets */
+@keyframes floatCode {
+  0% { transform: translateX(100vw); }
+  100% { transform: translateX(-200%); }
+}

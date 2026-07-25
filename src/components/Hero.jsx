@@ -137,7 +137,7 @@ export default function Hero() {
 
           {/* Tech stack icons */}
           <div className="flex gap-4 pt-6">
-            {['fa-brands fa-react', 'fa-brands fa-node-js', 'fa-brands fa-js', 'fa-brands fa-python'].map((icon, i) => (
+            {['fa-brands fa-react', 'fa-brands fa-node-js', 'fa-brands fa-js', 'fa-brands fa-python', 'devicon-cplusplus-plain'].map((icon, i) => (
               <motion.div
                 key={icon}
                 initial={{ opacity: 0, y: 20 }}

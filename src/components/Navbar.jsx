@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useTheme } from '../context/ThemeContext';
 import ScrambleText from './ScrambleText';
 import MagneticButton from './MagneticButton';
+import AnimatedLogo from './AnimatedLogo';
 
 const navLinks = [
   { href: '#home-section', label: 'Home', icon: 'fa-solid fa-house' },
@@ -82,9 +83,8 @@ export default function Navbar() {
             <a
               href="#home-section"
               onClick={(e) => handleNavClick(e, '#home-section')}
-              className="text-white font-black text-2xl uppercase tracking-wider hover:text-primary transition-colors"
             >
-              <ScrambleText text="Ravi." />
+              <AnimatedLogo />
             </a>
           </MagneticButton>
 

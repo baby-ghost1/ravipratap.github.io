@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { useTheme } from '../context/ThemeContext';
 
 const shortcuts = [
   { key: 'G', action: 'GitHub', url: 'https://github.com/baby-ghost1' },
@@ -8,6 +9,7 @@ const shortcuts = [
 ];
 
 export default function KeyboardShortcuts() {
+  const { toggleTheme } = useTheme();
   const [showHint, setShowHint] = useState(false);
   const [lastAction, setLastAction] = useState(null);
 
@@ -31,7 +33,7 @@ export default function KeyboardShortcuts() {
           document.querySelector(shortcut.section)?.scrollIntoView({ behavior: 'smooth' });
         }
         if (shortcut.action === 'Toggle Theme') {
-          document.body.classList.toggle('dark-mode');
+          toggleTheme();
         }
       }
     };

@@ -4,7 +4,7 @@
   "description": "Portfolio of Ravi Pratap, Full Stack Developer from IIT Patna",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#374151",
-  "theme_color": "#ffbd39",
+  "background_color": "#000000",
+  "theme_color": "#00d4ff",
   "orientation": "portrait-primary"
 }

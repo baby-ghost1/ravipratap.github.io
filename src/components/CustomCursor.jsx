@@ -55,8 +55,8 @@ export default function CustomCursor() {
           width: isHovering ? 48 : 32,
           height: isHovering ? 48 : 32,
           transform: `translate(${pos.x - (isHovering ? 24 : 16)}px, ${pos.y - (isHovering ? 24 : 16)}px)`,
-          borderColor: isHovering ? 'rgba(255, 189, 57, 0.6)' : 'rgba(255, 255, 255, 0.2)',
-          backgroundColor: isHovering ? 'rgba(255, 189, 57, 0.05)' : 'transparent',
+          borderColor: isHovering ? 'rgba(0, 212, 255, 0.6)' : 'rgba(255, 255, 255, 0.2)',
+          backgroundColor: isHovering ? 'rgba(0, 212, 255, 0.05)' : 'transparent',
         }}
       />
       {/* Inner dot */}

@@ -11,13 +11,8 @@ export default {
         poppins: ['Poppins', 'sans-serif'],
       },
       colors: {
-        primary: '#ffbd39',
+        primary: '#00d4ff',
         secondary: '#a0f669',
-        dark: {
-          bg: '#0f1220',
-          card: '#161a2e',
-          text: '#cfd2ff',
-        },
       },
       animation: {
         'heartbeat': 'heartbeat 1.6s ease-in-out infinite',

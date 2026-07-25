@@ -47,7 +47,7 @@ export default function ParticleBackground() {
         // Draw particle
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(255, 189, 57, ${p.opacity})`;
+        ctx.fillStyle = `rgba(0, 212, 255, ${p.opacity})`;
         ctx.fill();
 
         // Draw connections
@@ -60,7 +60,7 @@ export default function ParticleBackground() {
             ctx.beginPath();
             ctx.moveTo(p.x, p.y);
             ctx.lineTo(particles[j].x, particles[j].y);
-            ctx.strokeStyle = `rgba(255, 189, 57, ${0.05 * (1 - dist / 120)})`;
+            ctx.strokeStyle = `rgba(0, 212, 255, ${0.05 * (1 - dist / 120)})`;
             ctx.lineWidth = 0.5;
             ctx.stroke();
           }

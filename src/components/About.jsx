@@ -45,9 +45,9 @@ export default function About() {
           {/* Editor tab */}
           <div className="flex items-center gap-2 px-4 py-3 bg-[#16161e] border-b border-white/5">
             <div className="flex gap-1.5">
-              <div className="w-3 h-3 rounded-full bg-[#ff5f56]" />
-              <div className="w-3 h-3 rounded-full bg-[#ffbd2e]" />
-              <div className="w-3 h-3 rounded-full bg-[#27c93f]" />
+              <div className="w-2.5 h-2.5 rounded-full bg-[#ff5f56]" />
+              <div className="w-2.5 h-2.5 rounded-full bg-[#ffbd2e]" />
+              <div className="w-2.5 h-2.5 rounded-full bg-[#27c93f]" />
             </div>
             <span className="ml-3 text-xs text-gray-500 font-mono">about.tsx</span>
           </div>

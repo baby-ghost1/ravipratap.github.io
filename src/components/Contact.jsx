@@ -143,11 +143,11 @@ export default function Contact() {
             <svg viewBox="0 0 400 6" className="w-full h-1.5" preserveAspectRatio="none">
               <defs>
                 <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-                  <stop offset="0%" stopColor="#ffbd39" stopOpacity="0.1" />
-                  <stop offset="30%" stopColor="#ffbd39" stopOpacity="0.6" />
-                  <stop offset="50%" stopColor="#ffbd39" stopOpacity="1" />
-                  <stop offset="70%" stopColor="#ffbd39" stopOpacity="0.6" />
-                  <stop offset="100%" stopColor="#ffbd39" stopOpacity="0.1" />
+                  <stop offset="0%" stopColor="#e63946" stopOpacity="0.1" />
+                  <stop offset="30%" stopColor="#e63946" stopOpacity="0.6" />
+                  <stop offset="50%" stopColor="#e63946" stopOpacity="1" />
+                  <stop offset="70%" stopColor="#e63946" stopOpacity="0.6" />
+                  <stop offset="100%" stopColor="#e63946" stopOpacity="0.1" />
                 </linearGradient>
               </defs>
               <rect x="0" y="2" width="400" height="2" rx="1" fill="url(#lineGrad)" />
@@ -158,7 +158,7 @@ export default function Contact() {
           <p className="text-gray-500 text-xs font-mono">
             {"/* "}&copy;{new Date().getFullYear()} Made with{" "}
             <i
-              className="fa-solid fa-heart text-[#e63946] text-sm cursor-pointer inline-block animate-[heartbeat_1.6s_ease-in-out_infinite,glowPulse_3.5s_ease-in-out_infinite] hover:animate-[heartbeat_0.6s_ease-in-out_infinite,glowPulse_1.5s_ease-in-out_infinite] transition-all duration-200"
+              className="fa-solid fa-heart text-[#e63946] text-sm cursor-pointer inline-block animate-heartbeat animate-glow-pulse hover:animate-[heartbeat_0.6s_ease-in-out_infinite] transition-all duration-200"
               style={{ filter: 'drop-shadow(0 0 6px rgba(230, 57, 70, 0.6))' }}
               onClick={createParticles}
             />{" */"}

@@ -58,7 +58,7 @@ export default function Loader({ onComplete }) {
 
   return (
     <div
-      className={`fixed inset-0 z-[9999] bg-[#0d1117] flex flex-col items-center justify-center transition-opacity duration-500 ${
+      className={`fixed inset-0 z-[9999] bg-[#1a1b26] flex flex-col items-center justify-center transition-opacity duration-500 ${
         done ? 'opacity-0 pointer-events-none' : 'opacity-100'
       }`}
     >
@@ -108,7 +108,7 @@ export default function Loader({ onComplete }) {
           </div>
           <div className="h-1 bg-white/5 rounded-full overflow-hidden">
             <div
-              className="h-full bg-gradient-to-r from-primary to-[#e63946] rounded-full transition-all duration-100"
+              className="h-full bg-gradient-to-r from-primary to-[#0891b2] rounded-full transition-all duration-100"
               style={{ width: `${progress}%` }}
             />
           </div>

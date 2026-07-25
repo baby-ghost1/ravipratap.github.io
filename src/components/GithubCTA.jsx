@@ -1,10 +1,18 @@
 import { motion } from 'framer-motion';
 import MagneticButton from './MagneticButton';
+import ScrollReveal from './ScrollReveal';
 
 export default function GithubCTA() {
   return (
-    <section className="py-20 transition-colors duration-300">
-      <div className="max-w-4xl mx-auto px-6">
+    <section className="py-28 transition-colors duration-300">
+      <div className="max-w-6xl mx-auto px-6">
+        <ScrollReveal variant="fadeUp">
+          <span className="text-primary font-mono text-sm">// GitHub</span>
+          <h2 className="text-4xl md:text-5xl font-bold text-white mt-2">
+            Open Source
+          </h2>
+          <div className="w-20 h-1 bg-primary mt-4 rounded-full mb-16" />
+        </ScrollReveal>
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}

@@ -6,6 +6,17 @@ import TiltCard from './TiltCard';
 
 const projects = [
   {
+    title: 'AssessAI',
+    subtitle: 'AI Assessment Platform',
+    description: 'Full-stack AI-powered assessment platform with AI question generation, real-time proctoring, and LeetCode-style coding workspace with multi-language execution.',
+    tech: ['React', 'Redux Toolkit', 'Express', 'MongoDB', 'Socket.io', 'AI APIs'],
+    image: '/images/assessai.svg',
+    liveUrl: 'https://assessai-beta.vercel.app/',
+    githubUrl: 'https://github.com/baby-ghost1/Assess-AI',
+    date: 'June 2026',
+    color: '#61dafb',
+  },
+  {
     title: 'Cliply',
     subtitle: 'Facebook Video Downloader',
     description: 'Full-stack web app to download Facebook videos & reels in multiple resolutions with merged audio support.',
